@@ -1,5 +1,7 @@
 node_modules/
 .expo/
+.env.vercel.local
+.vercel/
 dist/
 npm-debug.*
 *.jks
